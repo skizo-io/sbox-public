@@ -1,0 +1,1071 @@
+{
+  "format": "dama-material-catalog",
+  "version": 1,
+  "packs": [
+    {
+      "id": "ja-ko-jlpt-n1",
+      "title": "JLPT N1 · 일본어 → 한국어",
+      "description": "첨부 원본 자료. 일부 단어에는 예문·번역이 포함되지 않습니다.",
+      "language": "일본어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n1.json",
+      "sha256": "e17297b77e61055a3004e099cf7f00b8105a59f95dab1da68c06b1ee198987c6",
+      "bytes": 1548090,
+      "cards": 4151,
+      "decks": {
+        "JLPT N1": 4151
+      }
+    },
+    {
+      "id": "ja-ko-jlpt-n2",
+      "title": "JLPT N2 · 일본어 → 한국어",
+      "description": "첨부 원본 자료. 일부 단어에는 예문·번역이 포함되지 않습니다.",
+      "language": "일본어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n2.json",
+      "sha256": "fa43088dbb7a67ad5ef010ca5ba79f3940003cd214606c9a909889c857f89b45",
+      "bytes": 951147,
+      "cards": 2361,
+      "decks": {
+        "JLPT N2": 2361
+      }
+    },
+    {
+      "id": "ja-ko-jlpt-n3",
+      "title": "JLPT N3 · 일본어 → 한국어",
+      "description": "첨부 원본 자료. 일부 단어에는 예문·번역이 포함되지 않습니다.",
+      "language": "일본어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n3.json",
+      "sha256": "78abc80534f5c5d22caa45240ed8bdc39ae5c1617cae4d0507aa88054185a4f6",
+      "bytes": 849839,
+      "cards": 2107,
+      "decks": {
+        "JLPT N3": 2107
+      }
+    },
+    {
+      "id": "ja-ko-jlpt-n4",
+      "title": "JLPT N4 · 일본어 → 한국어",
+      "description": "첨부 원본 자료. 일부 단어에는 예문·번역이 포함되지 않습니다.",
+      "language": "일본어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n4.json",
+      "sha256": "f10d61e90d33e2b4f60aad0424e50da41cb35c6a1a9ae5308e7902c95c0db579",
+      "bytes": 329398,
+      "cards": 666,
+      "decks": {
+        "JLPT N4": 666
+      }
+    },
+    {
+      "id": "ja-ko-jlpt-n5",
+      "title": "JLPT N5 · 일본어 → 한국어",
+      "description": "첨부 원본 자료. 일부 단어에는 예문·번역이 포함되지 않습니다.",
+      "language": "일본어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n5.json",
+      "sha256": "e951443d0514fa76053d810ffe1ada897aee8aaf0b6c41056e6d9327973e35be",
+      "bytes": 339918,
+      "cards": 745,
+      "decks": {
+        "JLPT N5": 745
+      }
+    },
+    {
+      "id": "ja-ko-grammar",
+      "title": "일본어 문법 · 일본어 → 한국어",
+      "description": "JLPT 등급 안내가 포함된 일본어 문법 원본 자료.",
+      "language": "일본어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-grammar.json",
+      "sha256": "bc2a539e1a00f6ec434d7e0cb52931578b687df1ced822085671d64a2ca04174",
+      "bytes": 413235,
+      "cards": 740,
+      "decks": {
+        "일한 문법": 740
+      }
+    },
+    {
+      "id": "ja-en-jlpt-n1",
+      "title": "JLPT N1 · JA→EN",
+      "description": "Japanese vocabulary with English meanings. Some cards do not include example sentences or translations.",
+      "language": "Japanese",
+      "targetLanguage": "English",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n1.json",
+      "sha256": "a84e23906f021f9ccce461366ed1fedc6b4b473af99dc04ddb0535c506eb1d99",
+      "bytes": 1567992,
+      "cards": 4151,
+      "decks": {
+        "JLPT N1": 4151
+      }
+    },
+    {
+      "id": "ja-en-jlpt-n2",
+      "title": "JLPT N2 · JA→EN",
+      "description": "Japanese vocabulary with English meanings. Some cards do not include example sentences or translations.",
+      "language": "Japanese",
+      "targetLanguage": "English",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n2.json",
+      "sha256": "e63d5a17bdfd629b01f4120e44eaafa74a2ab2ab873512392fed9345b8fb65cd",
+      "bytes": 966105,
+      "cards": 2361,
+      "decks": {
+        "JLPT N2": 2361
+      }
+    },
+    {
+      "id": "ja-en-jlpt-n3",
+      "title": "JLPT N3 · JA→EN",
+      "description": "Japanese vocabulary with English meanings. Some cards do not include example sentences or translations.",
+      "language": "Japanese",
+      "targetLanguage": "English",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n3.json",
+      "sha256": "6106ae69327d2e021faa2d04e2a56a8d1d6fc0fc2219c4fd26ae352ee8087fce",
+      "bytes": 862796,
+      "cards": 2107,
+      "decks": {
+        "JLPT N3": 2107
+      }
+    },
+    {
+      "id": "ja-en-jlpt-n4",
+      "title": "JLPT N4 · JA→EN",
+      "description": "Japanese vocabulary with English meanings. Some cards do not include example sentences or translations.",
+      "language": "Japanese",
+      "targetLanguage": "English",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n4.json",
+      "sha256": "445f907289ab130947f5a964cfe6416144d473235c10dc8db2b14348ffe4b40f",
+      "bytes": 332614,
+      "cards": 666,
+      "decks": {
+        "JLPT N4": 666
+      }
+    },
+    {
+      "id": "ja-en-jlpt-n5",
+      "title": "JLPT N5 · JA→EN",
+      "description": "Japanese vocabulary with English meanings. Some cards do not include example sentences or translations.",
+      "language": "Japanese",
+      "targetLanguage": "English",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n5.json",
+      "sha256": "05638a1aa71eebef1e5dc7339e08bf1784e999f38b7a944aceb8415a9dd2528d",
+      "bytes": 344788,
+      "cards": 745,
+      "decks": {
+        "JLPT N5": 745
+      }
+    },
+    {
+      "id": "ja-en-grammar",
+      "title": "JA→EN Grammar",
+      "description": "Japanese grammar with English meanings, examples and explanations. JLPT levels are included in the notes.",
+      "language": "Japanese",
+      "targetLanguage": "English",
+      "version": "2",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-grammar-v2.json",
+      "sha256": "ccc027d4b27bbeb9345c4c93127958d34f8c11f051e9700443cd9a2c6a7795eb",
+      "bytes": 432354,
+      "cards": 740,
+      "decks": {
+        "JA→EN Grammar": 740
+      }
+    },
+    {
+      "id": "ko-en-nikl-grade1",
+      "title": "KO→EN NIKL 1",
+      "description": "NIKL curriculum vocabulary, grade 1. Original study content preserved. Pronunciation is an approximate guide; not a verified official test-level list.",
+      "language": "한국어",
+      "targetLanguage": "영어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade1.json",
+      "sha256": "b8ec42fcd23b5674901f81ed6972c2487e06dfe6301185369cb1bea35b84f21d",
+      "bytes": 263319,
+      "cards": 735,
+      "decks": {
+        "KO→EN NIKL 1": 735
+      }
+    },
+    {
+      "id": "ko-en-nikl-grade2",
+      "title": "KO→EN NIKL 2",
+      "description": "NIKL curriculum vocabulary, grade 2. Original study content preserved. Pronunciation is an approximate guide; not a verified official test-level list.",
+      "language": "한국어",
+      "targetLanguage": "영어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade2.json",
+      "sha256": "ad559521c2b678e1820b8a02465dd5084b01b5172e4e1dda3cc26e1e04e42664",
+      "bytes": 392003,
+      "cards": 1100,
+      "decks": {
+        "KO→EN NIKL 2": 1100
+      }
+    },
+    {
+      "id": "ko-en-nikl-grade3",
+      "title": "KO→EN NIKL 3",
+      "description": "NIKL curriculum vocabulary, grade 3. Original study content preserved. Pronunciation is an approximate guide; not a verified official test-level list.",
+      "language": "한국어",
+      "targetLanguage": "영어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade3.json",
+      "sha256": "595d14648c6841098601b6a5ff132c7ab0e4f61de032df61b6e885cd7eaa746a",
+      "bytes": 595437,
+      "cards": 1655,
+      "decks": {
+        "KO→EN NIKL 3": 1655
+      }
+    },
+    {
+      "id": "ko-en-nikl-grade4",
+      "title": "KO→EN NIKL 4",
+      "description": "NIKL curriculum vocabulary, grade 4. Original study content preserved. Pronunciation is an approximate guide; not a verified official test-level list.",
+      "language": "한국어",
+      "targetLanguage": "영어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade4.json",
+      "sha256": "fa46616504e2a4d14ecfb497a1dc29baf4e74154fbf71bdf0bd349f069782a43",
+      "bytes": 788555,
+      "cards": 2200,
+      "decks": {
+        "KO→EN NIKL 4": 2200
+      }
+    },
+    {
+      "id": "ko-en-nikl-grade5",
+      "title": "KO→EN NIKL 5",
+      "description": "NIKL curriculum vocabulary, grade 5. Original study content preserved. Pronunciation is an approximate guide; not a verified official test-level list.",
+      "language": "한국어",
+      "targetLanguage": "영어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade5.json",
+      "sha256": "b8f1503a894a13da8daf7a6ab7108c0decb0bf3f70671bca50288744883256c2",
+      "bytes": 845348,
+      "cards": 2365,
+      "decks": {
+        "KO→EN NIKL 5": 2365
+      }
+    },
+    {
+      "id": "ko-en-nikl-grade6",
+      "title": "KO→EN NIKL 6",
+      "description": "NIKL curriculum vocabulary, grade 6. Original study content preserved. Pronunciation is an approximate guide; not a verified official test-level list.",
+      "language": "한국어",
+      "targetLanguage": "영어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade6.json",
+      "sha256": "274d19ef935547aab93feac958bc79078f1e2942a24f9dd687edfdc36c6823b5",
+      "bytes": 934014,
+      "cards": 2580,
+      "decks": {
+        "KO→EN NIKL 6": 2580
+      }
+    },
+    {
+      "id": "ko-ja-nikl-grade1",
+      "title": "KO→JA NIKL 1級",
+      "description": "国立国語院の教育課程語彙・1級。学習内容は原文のままです。読みは発音の近似表記で、公式試験の級別語彙を保証するものではありません。",
+      "language": "한국어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade1.json",
+      "sha256": "8e7fc6316c5d33c3131432c38f926e570e3c00b2911dca23ab9631f5ad557af7",
+      "bytes": 268319,
+      "cards": 735,
+      "decks": {
+        "KO→JA NIKL 1級": 735
+      }
+    },
+    {
+      "id": "ko-ja-nikl-grade2",
+      "title": "KO→JA NIKL 2級",
+      "description": "国立国語院の教育課程語彙・2級。学習内容は原文のままです。読みは発音の近似表記で、公式試験の級別語彙を保証するものではありません。",
+      "language": "한국어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade2.json",
+      "sha256": "4e1f34bb719b20532c827d7871a8f26d362d8945bb21aa9b364d8f591eee34d7",
+      "bytes": 402941,
+      "cards": 1100,
+      "decks": {
+        "KO→JA NIKL 2級": 1100
+      }
+    },
+    {
+      "id": "ko-ja-nikl-grade3",
+      "title": "KO→JA NIKL 3級",
+      "description": "国立国語院の教育課程語彙・3級。学習内容は原文のままです。読みは発音の近似表記で、公式試験の級別語彙を保証するものではありません。",
+      "language": "한국어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade3.json",
+      "sha256": "161301a126824da5d0c92c212982cb01d965a1a75cb436a62f446205a0110198",
+      "bytes": 615391,
+      "cards": 1655,
+      "decks": {
+        "KO→JA NIKL 3級": 1655
+      }
+    },
+    {
+      "id": "ko-ja-nikl-grade4",
+      "title": "KO→JA NIKL 4級",
+      "description": "国立国語院の教育課程語彙・4級。学習内容は原文のままです。読みは発音の近似表記で、公式試験の級別語彙を保証するものではありません。",
+      "language": "한국어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade4.json",
+      "sha256": "e22dab1e93c792dc5e19b110794f0e1b0dc92b0191efaadcb6aa6fdab25339f3",
+      "bytes": 798163,
+      "cards": 2200,
+      "decks": {
+        "KO→JA NIKL 4級": 2200
+      }
+    },
+    {
+      "id": "ko-ja-nikl-grade5",
+      "title": "KO→JA NIKL 5級",
+      "description": "国立国語院の教育課程語彙・5級。学習内容は原文のままです。読みは発音の近似表記で、公式試験の級別語彙を保証するものではありません。",
+      "language": "한국어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade5.json",
+      "sha256": "835efcb0c3586805f85761ea5bc13e25a2c9506e40227002e512980c8a001e51",
+      "bytes": 859566,
+      "cards": 2365,
+      "decks": {
+        "KO→JA NIKL 5級": 2365
+      }
+    },
+    {
+      "id": "ko-ja-nikl-grade6",
+      "title": "KO→JA NIKL 6級",
+      "description": "国立国語院の教育課程語彙・6級。学習内容は原文のままです。読みは発音の近似表記で、公式試験の級別語彙を保証するものではありません。",
+      "language": "한국어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade6.json",
+      "sha256": "690c89aaefb5ead04ad6d8b23fbb15aeee522ec646b46890b3d7f9a84c426229",
+      "bytes": 947653,
+      "cards": 2580,
+      "decks": {
+        "KO→JA NIKL 6級": 2580
+      }
+    },
+    {
+      "id": "en-ko-cefr-a1",
+      "title": "CEFR A1 · 영어→한국어",
+      "description": "사용자 제공 CEFR A1 영어 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 단계 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A1_en-ko.json",
+      "sha256": "8adeaed1a96d7a68beabdaf62fe5ad161d850cb7176aae25958b21ec3ef205aa",
+      "bytes": 337638,
+      "cards": 820,
+      "decks": {
+        "CEFR A1 · 영어→한국어": 820
+      }
+    },
+    {
+      "id": "en-ko-cefr-a2",
+      "title": "CEFR A2 · 영어→한국어",
+      "description": "사용자 제공 CEFR A2 영어 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 단계 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A2_en-ko.json",
+      "sha256": "a83d3de0f89fe6757e2f516100bdb31b3dae1ffcc280431c4e6f156cf98471ad",
+      "bytes": 433934,
+      "cards": 1135,
+      "decks": {
+        "CEFR A2 · 영어→한국어": 1135
+      }
+    },
+    {
+      "id": "en-ko-cefr-b1",
+      "title": "CEFR B1 · 영어→한국어",
+      "description": "사용자 제공 CEFR B1 영어 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 단계 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B1_en-ko.json",
+      "sha256": "0e08aa6c0c3c1403dccc454456a95805e71d6659b383432192a9f6664513971a",
+      "bytes": 730496,
+      "cards": 1889,
+      "decks": {
+        "CEFR B1 · 영어→한국어": 1889
+      }
+    },
+    {
+      "id": "en-ko-cefr-b2",
+      "title": "CEFR B2 · 영어→한국어",
+      "description": "사용자 제공 CEFR B2 영어 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 단계 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B2_en-ko.json",
+      "sha256": "e799ee070bbdccc33f7390b3b8a221a9c24626b88a3205f5baaa2d5fce6e771b",
+      "bytes": 1020582,
+      "cards": 2539,
+      "decks": {
+        "CEFR B2 · 영어→한국어": 2539
+      }
+    },
+    {
+      "id": "en-ko-cefr-c1",
+      "title": "CEFR C1 · 영어→한국어",
+      "description": "사용자 제공 CEFR C1 영어 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 단계 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C1_en-ko.json",
+      "sha256": "2f83147b8eb4c80e7510a5bf782f4c068f872ab4b793c8d62555cd50ddf317d4",
+      "bytes": 1668738,
+      "cards": 4071,
+      "decks": {
+        "CEFR C1 · 영어→한국어": 4071
+      }
+    },
+    {
+      "id": "en-ko-cefr-c2",
+      "title": "CEFR C2 · 영어→한국어",
+      "description": "사용자 제공 CEFR C2 영어 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 단계 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C2_en-ko.json",
+      "sha256": "4ce697d3256b87cdf914efb95a1cd0fa4a956590178e1e51093772e2eab8e774",
+      "bytes": 502612,
+      "cards": 1269,
+      "decks": {
+        "CEFR C2 · 영어→한국어": 1269
+      }
+    },
+    {
+      "id": "en-ja-cefr-a1",
+      "title": "CEFR A1 · 英語→日本語",
+      "description": "提供されたCEFR A1の英語語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A1_en-ja.json",
+      "sha256": "2d374a1ac512779754b226f916784253616e188465081b057e20b8f02a15e898",
+      "bytes": 341024,
+      "cards": 820,
+      "decks": {
+        "CEFR A1 · 英語→日本語": 820
+      }
+    },
+    {
+      "id": "en-ja-cefr-a2",
+      "title": "CEFR A2 · 英語→日本語",
+      "description": "提供されたCEFR A2の英語語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A2_en-ja.json",
+      "sha256": "43cf35bc6322f85ad674996952883b4f1ea0c0a0de0f2d8d5eda425afe910909",
+      "bytes": 439726,
+      "cards": 1135,
+      "decks": {
+        "CEFR A2 · 英語→日本語": 1135
+      }
+    },
+    {
+      "id": "en-ja-cefr-b1",
+      "title": "CEFR B1 · 英語→日本語",
+      "description": "提供されたCEFR B1の英語語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B1_en-ja.json",
+      "sha256": "191643acbff48267263ee169b967099dad2404d06ca4c8e23a98dd6b5bfe6ab2",
+      "bytes": 739324,
+      "cards": 1889,
+      "decks": {
+        "CEFR B1 · 英語→日本語": 1889
+      }
+    },
+    {
+      "id": "en-ja-cefr-b2",
+      "title": "CEFR B2 · 英語→日本語",
+      "description": "提供されたCEFR B2の英語語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B2_en-ja.json",
+      "sha256": "b3cd0940fbf181d19d6785484bc71d21116f7dc6044b4944f5db0a9524095e9c",
+      "bytes": 1033755,
+      "cards": 2539,
+      "decks": {
+        "CEFR B2 · 英語→日本語": 2539
+      }
+    },
+    {
+      "id": "en-ja-cefr-c1",
+      "title": "CEFR C1 · 英語→日本語",
+      "description": "提供されたCEFR C1の英語語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C1_en-ja.json",
+      "sha256": "9a42382075156aaa8ed5da4699e3ff9bf13c0a05b406759ddc00840acbff6957",
+      "bytes": 1688045,
+      "cards": 4071,
+      "decks": {
+        "CEFR C1 · 英語→日本語": 4071
+      }
+    },
+    {
+      "id": "en-ja-cefr-c2",
+      "title": "CEFR C2 · 英語→日本語",
+      "description": "提供されたCEFR C2の英語語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C2_en-ja.json",
+      "sha256": "77788f2638647e51bbfba06206ee2771d364c797741db213c10b8cb7ea5e4b75",
+      "bytes": 507688,
+      "cards": 1269,
+      "decks": {
+        "CEFR C2 · 英語→日本語": 1269
+      }
+    },
+    {
+      "id": "en-ko-eiken-5kyu",
+      "title": "EIKEN 5급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-5kyu_en-ko.json",
+      "sha256": "9a1e9c1678ee7538f5b6d4aeecb7e6936e0dfc3ab028ef53a300a70ec67936d3",
+      "bytes": 266066,
+      "cards": 611,
+      "decks": {
+        "EIKEN 5급 · 영어→한국어": 611
+      }
+    },
+    {
+      "id": "en-ko-eiken-4kyu",
+      "title": "EIKEN 4급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-4kyu_en-ko.json",
+      "sha256": "71fd79731f515277b241074ce9522f8c37c9b3afc82405d6a8fa7ec33b03203d",
+      "bytes": 209586,
+      "cards": 544,
+      "decks": {
+        "EIKEN 4급 · 영어→한국어": 544
+      }
+    },
+    {
+      "id": "en-ko-eiken-3kyu",
+      "title": "EIKEN 3급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-3kyu_en-ko.json",
+      "sha256": "b2a8ce12cd0549a3391ffe1b030c9a4730a346770963620724979973aa8af611",
+      "bytes": 252080,
+      "cards": 646,
+      "decks": {
+        "EIKEN 3급 · 영어→한국어": 646
+      }
+    },
+    {
+      "id": "en-ko-eiken-pre2kyu",
+      "title": "EIKEN 준2급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2kyu_en-ko.json",
+      "sha256": "c09b1ad16b6da705d9e864a8cd0deb18cf9b21d2b0677b625771dc7ebe8ee12d",
+      "bytes": 651404,
+      "cards": 1659,
+      "decks": {
+        "EIKEN 준2급 · 영어→한국어": 1659
+      }
+    },
+    {
+      "id": "en-ko-eiken-pre2pluskyu",
+      "title": "EIKEN 준2+급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2pluskyu_en-ko.json",
+      "sha256": "b455350eedbbf080ecba8eb019b0b5b429074dbf94308b7071571f6755e5c069",
+      "bytes": 386661,
+      "cards": 951,
+      "decks": {
+        "EIKEN 준2+급 · 영어→한국어": 951
+      }
+    },
+    {
+      "id": "en-ko-eiken-2kyu",
+      "title": "EIKEN 2급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-2kyu_en-ko.json",
+      "sha256": "3bd4d5435cacd61d3cf37f90084d983f29887a04d98c2ae2ebe85869e2550889",
+      "bytes": 437321,
+      "cards": 1099,
+      "decks": {
+        "EIKEN 2급 · 영어→한국어": 1099
+      }
+    },
+    {
+      "id": "en-ko-eiken-pre1kyu",
+      "title": "EIKEN 준1급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre1kyu_en-ko.json",
+      "sha256": "9e116ef6370d653c3db940f8efdcdb4afd855da37c6cec70f64d58701188fd8e",
+      "bytes": 1125483,
+      "cards": 2696,
+      "decks": {
+        "EIKEN 준1급 · 영어→한국어": 2696
+      }
+    },
+    {
+      "id": "en-ko-eiken-1kyu",
+      "title": "EIKEN 1급 · 영어→한국어",
+      "description": "사용자 제공 영검 어휘 자료. 일부 카드에는 예문이 없습니다. 학습 내용은 원본 그대로이며 번역·용법 전수 검수나 공식 급별 지정 목록을 보증하지 않습니다.",
+      "language": "영어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-1kyu_en-ko.json",
+      "sha256": "0169f3c71780eb64d762e45cd85d08eb886823fc0f3ec737d6234acd2ae068e2",
+      "bytes": 1472460,
+      "cards": 3517,
+      "decks": {
+        "EIKEN 1급 · 영어→한국어": 3517
+      }
+    },
+    {
+      "id": "en-ja-eiken-5kyu",
+      "title": "EIKEN 5級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-5kyu_en-ja.json",
+      "sha256": "8271c5df34f45319db18ecd408110052b2af62066da0e05ed7f6dac3f73bfbcb",
+      "bytes": 268344,
+      "cards": 611,
+      "decks": {
+        "EIKEN 5級 · 英語→日本語": 611
+      }
+    },
+    {
+      "id": "en-ja-eiken-4kyu",
+      "title": "EIKEN 4級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-4kyu_en-ja.json",
+      "sha256": "ada04c0604976f7833e9876929140d07f0bcd7f0bb2b4499d2de58f912533a9a",
+      "bytes": 212487,
+      "cards": 544,
+      "decks": {
+        "EIKEN 4級 · 英語→日本語": 544
+      }
+    },
+    {
+      "id": "en-ja-eiken-3kyu",
+      "title": "EIKEN 3級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-3kyu_en-ja.json",
+      "sha256": "b0f7290bed523c28419e1b56aa807cf41a03ff3f6efdfe164035e15f21059549",
+      "bytes": 254903,
+      "cards": 646,
+      "decks": {
+        "EIKEN 3級 · 英語→日本語": 646
+      }
+    },
+    {
+      "id": "en-ja-eiken-pre2kyu",
+      "title": "EIKEN 準2級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2kyu_en-ja.json",
+      "sha256": "a00a70390062b97769aab454f2a57334121be4ccc4f3ceea67589dc45b643a36",
+      "bytes": 659028,
+      "cards": 1659,
+      "decks": {
+        "EIKEN 準2級 · 英語→日本語": 1659
+      }
+    },
+    {
+      "id": "en-ja-eiken-pre2pluskyu",
+      "title": "EIKEN 準2+級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2pluskyu_en-ja.json",
+      "sha256": "8563f04be45a759a4ee8cc69bd5f8a5a0ee5827cfc6c01a453231bccc10f908e",
+      "bytes": 391517,
+      "cards": 951,
+      "decks": {
+        "EIKEN 準2+級 · 英語→日本語": 951
+      }
+    },
+    {
+      "id": "en-ja-eiken-2kyu",
+      "title": "EIKEN 2級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-2kyu_en-ja.json",
+      "sha256": "4dd6a1b21051b2ebe6b4676d9ff08b80c524e9f465164de893e02ddb4e402ecc",
+      "bytes": 442539,
+      "cards": 1099,
+      "decks": {
+        "EIKEN 2級 · 英語→日本語": 1099
+      }
+    },
+    {
+      "id": "en-ja-eiken-pre1kyu",
+      "title": "EIKEN 準1級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre1kyu_en-ja.json",
+      "sha256": "64e4867a924cbdeef1770c98d78975246b791f685c7bc18e38add535f5324e8b",
+      "bytes": 1139538,
+      "cards": 2696,
+      "decks": {
+        "EIKEN 準1級 · 英語→日本語": 2696
+      }
+    },
+    {
+      "id": "en-ja-eiken-1kyu",
+      "title": "EIKEN 1級 · 英語→日本語",
+      "description": "提供された英検語彙資料。一部のカードには例文がありません。学習内容は原文のままで、翻訳・用法の全件確認や公式の級別指定語彙を保証するものではありません。",
+      "language": "영어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-1kyu_en-ja.json",
+      "sha256": "61ff26f55ec816b23f702280a3f60a6b0dda45847aa4582e04e470ea4d659fa0",
+      "bytes": 1488267,
+      "cards": 3517,
+      "decks": {
+        "EIKEN 1級 · 英語→日本語": 3517
+      }
+    },
+    {
+      "id": "dama-trivia-ko",
+      "title": "일반상식 · 한국어",
+      "description": "우주·지구·생물·문화 일반상식 54장. 앞면에 분야를 표시한 단일 꾸러미입니다.",
+      "language": "한국어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-trivia-ko.json",
+      "sha256": "fdafc93946fb271ab2e4b57779aec992b64401fe94f4274cf6e246d653df7af1",
+      "bytes": 18050,
+      "cards": 54,
+      "decks": {
+        "일반상식": 54
+      }
+    },
+    {
+      "id": "dama-trivia-ja",
+      "title": "一般常識 · 日本語",
+      "description": "宇宙・地球・生物・文化の一般常識54枚。表面に分野を表示した1つのパックです。",
+      "language": "日本語",
+      "targetLanguage": "日本語",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-trivia-ja.json",
+      "sha256": "fc6bdc46275b4a088969542d1eeb6d83f1c9f1cf6354a704869928ea4dc50125",
+      "bytes": 18110,
+      "cards": 54,
+      "decks": {
+        "一般常識": 54
+      }
+    },
+    {
+      "id": "dama-idioms-ko",
+      "title": "사자성어 · 기본",
+      "description": "사자성어 102장. 한자와 한국어 뜻·학습 예문을 포함합니다.",
+      "language": "한국어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-idioms-ko.json",
+      "sha256": "cde12e6397ded62baf38e12f814d1c1653ef743d3ae1854244dbbba07e609e7a",
+      "bytes": 42270,
+      "cards": 102,
+      "decks": {
+        "사자성어 · 기본": 102
+      }
+    },
+    {
+      "id": "dama-capitals-ko",
+      "title": "국가와 수도",
+      "description": "UN 회원국 193개와 옵서버 2개에 대응하는 국가·수도 195장. 여러 수도와 정부 소재지 등은 추가 설명에서 구분합니다.",
+      "language": "한국어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-capitals-ko.json",
+      "sha256": "c0bdb349388195c36dae4a75f151a4866572954c1b45c4f1ebc612e109b10aca",
+      "bytes": 65235,
+      "cards": 195,
+      "decks": {
+        "국가와 수도": 195
+      }
+    },
+    {
+      "id": "dama-elements-ko",
+      "title": "화학 원소기호",
+      "description": "원소기호와 한국어 원소명 118장. 추가 설명에 원자번호·주기·족을 포함합니다.",
+      "language": "한국어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-elements-ko.json",
+      "sha256": "0aebdeab41868a3f953ee89bfffbac6f87e37962be0e8a1774d77df6732d0f6c",
+      "bytes": 38434,
+      "cards": 118,
+      "decks": {
+        "화학 원소기호": 118
+      }
+    },
+    {
+      "id": "ja-ja-shogaku1-reading",
+      "title": "小学1年生 漢字の読み",
+      "description": "小学1年生の学習漢字80字。漢字の読みを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku1_reading.json",
+      "sha256": "3680a2816e4b2a5d26824420870feee02cab587378d1bcf902718c95571e4a7b",
+      "bytes": 33042,
+      "cards": 80,
+      "decks": {
+        "小学1年生 漢字の読み": 80
+      }
+    },
+    {
+      "id": "ja-ja-shogaku1-writing",
+      "title": "小学1年生 漢字の書き",
+      "description": "小学1年生の学習漢字80字。漢字の書きを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku1_writing.json",
+      "sha256": "bae8a52161ecbaf1e118414eba3100ef009bcc7fc3553ed6e86b54a81231404d",
+      "bytes": 38318,
+      "cards": 80,
+      "decks": {
+        "小学1年生 漢字の書き": 80
+      }
+    },
+    {
+      "id": "ja-ja-shogaku2-reading",
+      "title": "小学2年生 漢字の読み",
+      "description": "小学2年生の学習漢字160字。漢字の読みを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku2_reading.json",
+      "sha256": "265a452f6bc49809f4c323f227ee1cd3841b2daa02db6b2fc0138c3e0d4de2aa",
+      "bytes": 66420,
+      "cards": 160,
+      "decks": {
+        "小学2年生 漢字の読み": 160
+      }
+    },
+    {
+      "id": "ja-ja-shogaku2-writing",
+      "title": "小学2年生 漢字の書き",
+      "description": "小学2年生の学習漢字160字。漢字の書きを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku2_writing.json",
+      "sha256": "df87d9bd400b33cb3dd236d0c0caf3e137a5a4c6b03b14d1f37928694f3bdfff",
+      "bytes": 77216,
+      "cards": 160,
+      "decks": {
+        "小学2年生 漢字の書き": 160
+      }
+    },
+    {
+      "id": "ja-ja-shogaku3-reading",
+      "title": "小学3年生 漢字の読み",
+      "description": "小学3年生の学習漢字200字。漢字の読みを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku3_reading.json",
+      "sha256": "3e0bfc54c025050f625feaf9f7221cc0205ab52acb5018494911c738d04937ae",
+      "bytes": 84289,
+      "cards": 200,
+      "decks": {
+        "小学3年生 漢字の読み": 200
+      }
+    },
+    {
+      "id": "ja-ja-shogaku3-writing",
+      "title": "小学3年生 漢字の書き",
+      "description": "小学3年生の学習漢字200字。漢字の書きを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku3_writing.json",
+      "sha256": "ab5c2ccc132939fb825418365c34d125961c06dec340b0984716ed22c7226f8f",
+      "bytes": 97578,
+      "cards": 200,
+      "decks": {
+        "小学3年生 漢字の書き": 200
+      }
+    },
+    {
+      "id": "ja-ja-shogaku4-reading",
+      "title": "小学4年生 漢字の読み",
+      "description": "小学4年生の学習漢字202字。漢字の読みを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku4_reading.json",
+      "sha256": "d9e0fb146085937e2ffad1468729ea1199ee4c44fd526b2128a24da285ed4d22",
+      "bytes": 86064,
+      "cards": 202,
+      "decks": {
+        "小学4年生 漢字の読み": 202
+      }
+    },
+    {
+      "id": "ja-ja-shogaku4-writing",
+      "title": "小学4年生 漢字の書き",
+      "description": "小学4年生の学習漢字202字。漢字の書きを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku4_writing.json",
+      "sha256": "ace082ebc2c5f9d58268fcf7d25c67ee856f4fc6dec87557d43971e6593c0fcf",
+      "bytes": 98374,
+      "cards": 202,
+      "decks": {
+        "小学4年生 漢字の書き": 202
+      }
+    },
+    {
+      "id": "ja-ja-shogaku5-reading",
+      "title": "小学5年生 漢字の読み",
+      "description": "小学5年生の学習漢字193字。漢字の読みを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku5_reading.json",
+      "sha256": "c303ef895bf31b9c30a42d0f2c125ff8e3c3e5560fa73e14514dc82734fee2b9",
+      "bytes": 82920,
+      "cards": 193,
+      "decks": {
+        "小学5年生 漢字の読み": 193
+      }
+    },
+    {
+      "id": "ja-ja-shogaku5-writing",
+      "title": "小学5年生 漢字の書き",
+      "description": "小学5年生の学習漢字193字。漢字の書きを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku5_writing.json",
+      "sha256": "1ff449c20c9a710977136f2942d64cbd530e102e761195ba9e1e0b341672ed82",
+      "bytes": 95101,
+      "cards": 193,
+      "decks": {
+        "小学5年生 漢字の書き": 193
+      }
+    },
+    {
+      "id": "ja-ja-shogaku6-reading",
+      "title": "小学6年生 漢字の読み",
+      "description": "小学6年生の学習漢字191字。漢字の読みを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku6_reading.json",
+      "sha256": "fd769145728c1c01fdd90bccc55a8569d0e72dc13c54deda64d30b391749c952",
+      "bytes": 82744,
+      "cards": 191,
+      "decks": {
+        "小学6年生 漢字の読み": 191
+      }
+    },
+    {
+      "id": "ja-ja-shogaku6-writing",
+      "title": "小学6年生 漢字の書き",
+      "description": "小学6年生の学習漢字191字。漢字の書きを学ぶカードです。",
+      "language": "일본어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku6_writing.json",
+      "sha256": "605d1fcc24e6c4fe18cfb8d7caa0fdfe012952eeb2594e5ee2f31c44f8b00598",
+      "bytes": 95109,
+      "cards": 191,
+      "decks": {
+        "小学6年生 漢字の書き": 191
+      }
+    },
+    {
+      "id": "es-ko-a1",
+      "title": "스페인어 A1 단어",
+      "description": "A1 기초 선정 단어 456개와 한국어 뜻·발음 안내입니다. 공식 DELE 전체 어휘 목록이 아닙니다.",
+      "language": "스페인어",
+      "targetLanguage": "한국어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-spanish-a1-ko.json",
+      "sha256": "119b98388837555087e35314be1cb08c3f02a84f7afe521e560d9890d6bc52db",
+      "bytes": 148687,
+      "cards": 456,
+      "decks": {
+        "스페인어 A1 단어": 456
+      }
+    },
+    {
+      "id": "es-ja-a1",
+      "title": "スペイン語 A1 単語",
+      "description": "A1基礎の選定語彙456語を、日本語の意味と発音表記で学びます。DELE公式の全語彙リストではありません。",
+      "language": "스페인어",
+      "targetLanguage": "일본어",
+      "version": "1",
+      "url": "https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-spanish-a1-ja.json",
+      "sha256": "9d320e213e1168501e612fe7c8667ef197359228f0be95e3b1e2966d41550ab6",
+      "bytes": 150804,
+      "cards": 456,
+      "decks": {
+        "スペイン語 A1 単語": 456
+      }
+    }
+  ]
+}
