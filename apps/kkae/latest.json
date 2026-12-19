@@ -2,9 +2,30 @@
   "app": "kkae",
   "platform": "macos",
   "version": "0.5.17",
-  "tag": "kkae-macos-v0.5.17",
+  "tag_name": "kkae-macos-v0.5.17",
+  "draft": false,
+  "prerelease": false,
   "assets": [
-    {"name": "Kkae-0.5.17.dmg", "sha256": "9ed01bf82e018dfb1cf78738c48e5c5aa8e9593fc3d8b32ac2b291439f9de941"},
-    {"name": "Kkae-0.5.17.zip", "sha256": "479ae8617e9a3772842d34746143bf5911cfdce68e8f1c2fbea6be903b40a5f2"}
+    {
+      "name": "Kkae-0.5.17.dmg",
+      "size": 2111648,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/skizo-io/sbox-public/releases/download/kkae-macos-v0.5.17/Kkae-0.5.17.dmg",
+      "sha256": "9ed01bf82e018dfb1cf78738c48e5c5aa8e9593fc3d8b32ac2b291439f9de941"
+    },
+    {
+      "name": "Kkae-0.5.17.zip",
+      "size": 2034899,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/skizo-io/sbox-public/releases/download/kkae-macos-v0.5.17/Kkae-0.5.17.zip",
+      "sha256": "479ae8617e9a3772842d34746143bf5911cfdce68e8f1c2fbea6be903b40a5f2"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size": 164,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/skizo-io/sbox-public/releases/download/kkae-macos-v0.5.17/SHA256SUMS",
+      "sha256": "cbc2bac91bdaf577fe616b6c85d50b205274d9e17b2137e267e0b268890b60ed"
+    }
   ]
 }
