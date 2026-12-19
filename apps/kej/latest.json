@@ -1,0 +1,10 @@
+{
+  "app": "kej",
+  "platform": "macos",
+  "version": "0.3.32",
+  "tag": "kej-macos-v0.3.32",
+  "assets": [
+    {"name": "Kej-0.3.32.dmg", "sha256": "9abe7d963f7ae0e5a52980c208ca01656b74d96be14b14d9da671cfab261f45d"},
+    {"name": "Kej-0.3.32.zip", "sha256": "2014df3bb9a9b2627d7677b3d56fb1d291f03ade0027c585b6320c1cf211796b"}
+  ]
+}

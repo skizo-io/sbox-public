@@ -18,7 +18,7 @@ trap cleanup EXIT
 archive="$work/Kkae-$version.zip"
 echo "Downloading Kkae $version..."
 curl --fail --location --silent --show-error --proto '=https' --proto-redir '=https' \
-  "https://github.com/skizo-io/kkae-releases/releases/download/v$version/Kkae-$version.zip" -o "$archive"
+  "https://github.com/skizo-io/sbox-public/releases/download/kkae-macos-v$version/Kkae-$version.zip" -o "$archive"
 actual=$(shasum -a 256 "$archive")
 [[ "${actual%% *}" == "$expected" ]] || { echo 'Checksum mismatch. Nothing was installed.' >&2; exit 1; }
 mkdir "$work/extracted"

@@ -16,7 +16,7 @@ trap 'rm -rf "$work"' EXIT
 archive="$work/Kej-$version.zip"
 echo "Kej $version 설치 파일을 받습니다."
 /usr/bin/curl --fail --location --silent --show-error --proto '=https' --proto-redir '=https' \
-  "https://github.com/skizo-io/kej-releases/releases/download/v$version/Kej-$version.zip" -o "$archive"
+  "https://github.com/skizo-io/sbox-public/releases/download/kej-macos-v$version/Kej-$version.zip" -o "$archive"
 actual=$(/usr/bin/shasum -a 256 "$archive")
 [[ "${actual%% *}" == "$expected" ]] || { echo '파일 체크섬이 다릅니다. 설치하지 않았습니다.' >&2; exit 1; }
 mkdir "$work/extracted"

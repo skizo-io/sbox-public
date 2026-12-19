@@ -1,0 +1,10 @@
+{
+  "app": "kkae",
+  "platform": "macos",
+  "version": "0.5.17",
+  "tag": "kkae-macos-v0.5.17",
+  "assets": [
+    {"name": "Kkae-0.5.17.dmg", "sha256": "9ed01bf82e018dfb1cf78738c48e5c5aa8e9593fc3d8b32ac2b291439f9de941"},
+    {"name": "Kkae-0.5.17.zip", "sha256": "479ae8617e9a3772842d34746143bf5911cfdce68e8f1c2fbea6be903b40a5f2"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "repository": "skizo-io/sbox-public",
+  "apps": {"kej": "apps/kej/latest.json", "kkae": "apps/kkae/latest.json"},
+  "materials": {"dama": "materials/dama/catalog.json"}
+}
