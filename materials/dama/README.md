@@ -4,7 +4,7 @@
 
 현재 **71종 · 93,189장**을 제공합니다. 한국어 16종, 일본어 25종, 영어 28종, 스페인어 2종입니다. 아래 표의 방향은 앞면 언어 → 답안 언어입니다.
 
-목록의 기준은 [catalog.json](https://raw.githubusercontent.com/skizo-io/dama-materials/main/catalog.json)입니다. 파일 형식은 `dama-card-pack` version 1이며, 각 항목에 바이트 수와 SHA256을 기록합니다.
+목록의 기준은 [catalog.json](https://raw.githubusercontent.com/skizo-io/sbox-public/main/materials/dama/catalog.json)입니다. 파일 형식은 `dama-card-pack` version 1이며, 각 항목에 바이트 수와 SHA256을 기록합니다.
 
 ## 한국어 / Korean
 
@@ -13,22 +13,22 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| KO→EN NIKL 1 | KO→EN | 735 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade1.json) |
-| KO→EN NIKL 2 | KO→EN | 1,100 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade2.json) |
-| KO→EN NIKL 3 | KO→EN | 1,655 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade3.json) |
-| KO→EN NIKL 4 | KO→EN | 2,200 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade4.json) |
-| KO→EN NIKL 5 | KO→EN | 2,365 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade5.json) |
-| KO→EN NIKL 6 | KO→EN | 2,580 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-en-nikl-grade6.json) |
-| KO→JA NIKL 1級 | KO→JA | 735 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade1.json) |
-| KO→JA NIKL 2級 | KO→JA | 1,100 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade2.json) |
-| KO→JA NIKL 3級 | KO→JA | 1,655 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade3.json) |
-| KO→JA NIKL 4級 | KO→JA | 2,200 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade4.json) |
-| KO→JA NIKL 5級 | KO→JA | 2,365 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade5.json) |
-| KO→JA NIKL 6級 | KO→JA | 2,580 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/ko-ja-nikl-grade6.json) |
-| 일반상식 · 한국어 | KO→KO | 54 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-trivia-ko.json) |
-| 사자성어 · 기본 | KO→KO | 102 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-idioms-ko.json) |
-| 국가와 수도 | KO→KO | 195 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-capitals-ko.json) |
-| 화학 원소기호 | KO→KO | 118 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-elements-ko.json) |
+| KO→EN NIKL 1 | KO→EN | 735 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-en-nikl-grade1.json) |
+| KO→EN NIKL 2 | KO→EN | 1,100 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-en-nikl-grade2.json) |
+| KO→EN NIKL 3 | KO→EN | 1,655 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-en-nikl-grade3.json) |
+| KO→EN NIKL 4 | KO→EN | 2,200 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-en-nikl-grade4.json) |
+| KO→EN NIKL 5 | KO→EN | 2,365 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-en-nikl-grade5.json) |
+| KO→EN NIKL 6 | KO→EN | 2,580 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-en-nikl-grade6.json) |
+| KO→JA NIKL 1級 | KO→JA | 735 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-ja-nikl-grade1.json) |
+| KO→JA NIKL 2級 | KO→JA | 1,100 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-ja-nikl-grade2.json) |
+| KO→JA NIKL 3級 | KO→JA | 1,655 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-ja-nikl-grade3.json) |
+| KO→JA NIKL 4級 | KO→JA | 2,200 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-ja-nikl-grade4.json) |
+| KO→JA NIKL 5級 | KO→JA | 2,365 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-ja-nikl-grade5.json) |
+| KO→JA NIKL 6級 | KO→JA | 2,580 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/ko-ja-nikl-grade6.json) |
+| 일반상식 · 한국어 | KO→KO | 54 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-trivia-ko.json) |
+| 사자성어 · 기본 | KO→KO | 102 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-idioms-ko.json) |
+| 국가와 수도 | KO→KO | 195 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-capitals-ko.json) |
+| 화학 원소기호 | KO→KO | 118 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-elements-ko.json) |
 
 </details>
 
@@ -39,18 +39,18 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| JLPT N1 · 일본어 → 한국어 | JA→KO | 4,151 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n1.json) |
-| JLPT N2 · 일본어 → 한국어 | JA→KO | 2,361 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n2.json) |
-| JLPT N3 · 일본어 → 한국어 | JA→KO | 2,107 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n3.json) |
-| JLPT N4 · 일본어 → 한국어 | JA→KO | 666 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n4.json) |
-| JLPT N5 · 일본어 → 한국어 | JA→KO | 745 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-jlpt-n5.json) |
-| 일본어 문법 · 일본어 → 한국어 | JA→KO | 740 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-ko-grammar.json) |
-| JLPT N1 · JA→EN | JA→EN | 4,151 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n1.json) |
-| JLPT N2 · JA→EN | JA→EN | 2,361 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n2.json) |
-| JLPT N3 · JA→EN | JA→EN | 2,107 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n3.json) |
-| JLPT N4 · JA→EN | JA→EN | 666 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n4.json) |
-| JLPT N5 · JA→EN | JA→EN | 745 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-jlpt-n5.json) |
-| JA→EN Grammar | JA→EN | 740 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-ja-en-grammar-v2.json) |
+| JLPT N1 · 일본어 → 한국어 | JA→KO | 4,151 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-ko-jlpt-n1.json) |
+| JLPT N2 · 일본어 → 한국어 | JA→KO | 2,361 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-ko-jlpt-n2.json) |
+| JLPT N3 · 일본어 → 한국어 | JA→KO | 2,107 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-ko-jlpt-n3.json) |
+| JLPT N4 · 일본어 → 한국어 | JA→KO | 666 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-ko-jlpt-n4.json) |
+| JLPT N5 · 일본어 → 한국어 | JA→KO | 745 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-ko-jlpt-n5.json) |
+| 일본어 문법 · 일본어 → 한국어 | JA→KO | 740 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-ko-grammar.json) |
+| JLPT N1 · JA→EN | JA→EN | 4,151 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-en-jlpt-n1.json) |
+| JLPT N2 · JA→EN | JA→EN | 2,361 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-en-jlpt-n2.json) |
+| JLPT N3 · JA→EN | JA→EN | 2,107 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-en-jlpt-n3.json) |
+| JLPT N4 · JA→EN | JA→EN | 666 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-en-jlpt-n4.json) |
+| JLPT N5 · JA→EN | JA→EN | 745 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-en-jlpt-n5.json) |
+| JA→EN Grammar | JA→EN | 740 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-ja-en-grammar-v2.json) |
 
 </details>
 
@@ -59,18 +59,18 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| 小学1年生 漢字の読み | JA→JA | 80 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku1_reading.json) |
-| 小学1年生 漢字の書き | JA→JA | 80 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku1_writing.json) |
-| 小学2年生 漢字の読み | JA→JA | 160 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku2_reading.json) |
-| 小学2年生 漢字の書き | JA→JA | 160 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku2_writing.json) |
-| 小学3年生 漢字の読み | JA→JA | 200 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku3_reading.json) |
-| 小学3年生 漢字の書き | JA→JA | 200 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku3_writing.json) |
-| 小学4年生 漢字の読み | JA→JA | 202 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku4_reading.json) |
-| 小学4年生 漢字の書き | JA→JA | 202 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku4_writing.json) |
-| 小学5年生 漢字の読み | JA→JA | 193 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku5_reading.json) |
-| 小学5年生 漢字の書き | JA→JA | 193 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku5_writing.json) |
-| 小学6年生 漢字の読み | JA→JA | 191 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku6_reading.json) |
-| 小学6年生 漢字の書き | JA→JA | 191 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/shogaku6_writing.json) |
+| 小学1年生 漢字の読み | JA→JA | 80 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku1_reading.json) |
+| 小学1年生 漢字の書き | JA→JA | 80 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku1_writing.json) |
+| 小学2年生 漢字の読み | JA→JA | 160 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku2_reading.json) |
+| 小学2年生 漢字の書き | JA→JA | 160 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku2_writing.json) |
+| 小学3年生 漢字の読み | JA→JA | 200 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku3_reading.json) |
+| 小学3年生 漢字の書き | JA→JA | 200 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku3_writing.json) |
+| 小学4年生 漢字の読み | JA→JA | 202 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku4_reading.json) |
+| 小学4年生 漢字の書き | JA→JA | 202 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku4_writing.json) |
+| 小学5年生 漢字の読み | JA→JA | 193 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku5_reading.json) |
+| 小学5年生 漢字の書き | JA→JA | 193 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku5_writing.json) |
+| 小学6年生 漢字の読み | JA→JA | 191 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku6_reading.json) |
+| 小学6年生 漢字の書き | JA→JA | 191 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/shogaku6_writing.json) |
 
 </details>
 
@@ -79,7 +79,7 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| 一般常識 · 日本語 | JA→JA | 54 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-trivia-ja.json) |
+| 一般常識 · 日本語 | JA→JA | 54 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-trivia-ja.json) |
 
 </details>
 
@@ -90,18 +90,18 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| CEFR A1 · 영어→한국어 | EN→KO | 820 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A1_en-ko.json) |
-| CEFR A2 · 영어→한국어 | EN→KO | 1,135 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A2_en-ko.json) |
-| CEFR B1 · 영어→한국어 | EN→KO | 1,889 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B1_en-ko.json) |
-| CEFR B2 · 영어→한국어 | EN→KO | 2,539 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B2_en-ko.json) |
-| CEFR C1 · 영어→한국어 | EN→KO | 4,071 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C1_en-ko.json) |
-| CEFR C2 · 영어→한국어 | EN→KO | 1,269 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C2_en-ko.json) |
-| CEFR A1 · 英語→日本語 | EN→JA | 820 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A1_en-ja.json) |
-| CEFR A2 · 英語→日本語 | EN→JA | 1,135 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-A2_en-ja.json) |
-| CEFR B1 · 英語→日本語 | EN→JA | 1,889 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B1_en-ja.json) |
-| CEFR B2 · 英語→日本語 | EN→JA | 2,539 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-B2_en-ja.json) |
-| CEFR C1 · 英語→日本語 | EN→JA | 4,071 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C1_en-ja.json) |
-| CEFR C2 · 英語→日本語 | EN→JA | 1,269 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/cefr-C2_en-ja.json) |
+| CEFR A1 · 영어→한국어 | EN→KO | 820 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-A1_en-ko.json) |
+| CEFR A2 · 영어→한국어 | EN→KO | 1,135 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-A2_en-ko.json) |
+| CEFR B1 · 영어→한국어 | EN→KO | 1,889 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-B1_en-ko.json) |
+| CEFR B2 · 영어→한국어 | EN→KO | 2,539 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-B2_en-ko.json) |
+| CEFR C1 · 영어→한국어 | EN→KO | 4,071 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-C1_en-ko.json) |
+| CEFR C2 · 영어→한국어 | EN→KO | 1,269 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-C2_en-ko.json) |
+| CEFR A1 · 英語→日本語 | EN→JA | 820 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-A1_en-ja.json) |
+| CEFR A2 · 英語→日本語 | EN→JA | 1,135 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-A2_en-ja.json) |
+| CEFR B1 · 英語→日本語 | EN→JA | 1,889 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-B1_en-ja.json) |
+| CEFR B2 · 英語→日本語 | EN→JA | 2,539 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-B2_en-ja.json) |
+| CEFR C1 · 英語→日本語 | EN→JA | 4,071 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-C1_en-ja.json) |
+| CEFR C2 · 英語→日本語 | EN→JA | 1,269 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/cefr-C2_en-ja.json) |
 
 </details>
 
@@ -110,22 +110,22 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| EIKEN 5급 · 영어→한국어 | EN→KO | 611 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-5kyu_en-ko.json) |
-| EIKEN 4급 · 영어→한국어 | EN→KO | 544 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-4kyu_en-ko.json) |
-| EIKEN 3급 · 영어→한국어 | EN→KO | 646 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-3kyu_en-ko.json) |
-| EIKEN 준2급 · 영어→한국어 | EN→KO | 1,659 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2kyu_en-ko.json) |
-| EIKEN 준2+급 · 영어→한국어 | EN→KO | 951 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2pluskyu_en-ko.json) |
-| EIKEN 2급 · 영어→한국어 | EN→KO | 1,099 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-2kyu_en-ko.json) |
-| EIKEN 준1급 · 영어→한국어 | EN→KO | 2,696 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre1kyu_en-ko.json) |
-| EIKEN 1급 · 영어→한국어 | EN→KO | 3,517 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-1kyu_en-ko.json) |
-| EIKEN 5級 · 英語→日本語 | EN→JA | 611 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-5kyu_en-ja.json) |
-| EIKEN 4級 · 英語→日本語 | EN→JA | 544 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-4kyu_en-ja.json) |
-| EIKEN 3級 · 英語→日本語 | EN→JA | 646 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-3kyu_en-ja.json) |
-| EIKEN 準2級 · 英語→日本語 | EN→JA | 1,659 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2kyu_en-ja.json) |
-| EIKEN 準2+級 · 英語→日本語 | EN→JA | 951 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre2pluskyu_en-ja.json) |
-| EIKEN 2級 · 英語→日本語 | EN→JA | 1,099 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-2kyu_en-ja.json) |
-| EIKEN 準1級 · 英語→日本語 | EN→JA | 2,696 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-pre1kyu_en-ja.json) |
-| EIKEN 1級 · 英語→日本語 | EN→JA | 3,517 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/eiken-1kyu_en-ja.json) |
+| EIKEN 5급 · 영어→한국어 | EN→KO | 611 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-5kyu_en-ko.json) |
+| EIKEN 4급 · 영어→한국어 | EN→KO | 544 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-4kyu_en-ko.json) |
+| EIKEN 3급 · 영어→한국어 | EN→KO | 646 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-3kyu_en-ko.json) |
+| EIKEN 준2급 · 영어→한국어 | EN→KO | 1,659 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-pre2kyu_en-ko.json) |
+| EIKEN 준2+급 · 영어→한국어 | EN→KO | 951 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-pre2pluskyu_en-ko.json) |
+| EIKEN 2급 · 영어→한국어 | EN→KO | 1,099 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-2kyu_en-ko.json) |
+| EIKEN 준1급 · 영어→한국어 | EN→KO | 2,696 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-pre1kyu_en-ko.json) |
+| EIKEN 1급 · 영어→한국어 | EN→KO | 3,517 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-1kyu_en-ko.json) |
+| EIKEN 5級 · 英語→日本語 | EN→JA | 611 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-5kyu_en-ja.json) |
+| EIKEN 4級 · 英語→日本語 | EN→JA | 544 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-4kyu_en-ja.json) |
+| EIKEN 3級 · 英語→日本語 | EN→JA | 646 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-3kyu_en-ja.json) |
+| EIKEN 準2級 · 英語→日本語 | EN→JA | 1,659 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-pre2kyu_en-ja.json) |
+| EIKEN 準2+級 · 英語→日本語 | EN→JA | 951 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-pre2pluskyu_en-ja.json) |
+| EIKEN 2級 · 英語→日本語 | EN→JA | 1,099 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-2kyu_en-ja.json) |
+| EIKEN 準1級 · 英語→日本語 | EN→JA | 2,696 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-pre1kyu_en-ja.json) |
+| EIKEN 1級 · 英語→日本語 | EN→JA | 3,517 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/eiken-1kyu_en-ja.json) |
 
 </details>
 
@@ -133,8 +133,8 @@
 
 | 자료 | 방향 | 카드 | 다운로드 |
 | --- | --- | ---: | --- |
-| 스페인어 A1 단어 | ES→KO | 456 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-spanish-a1-ko.json) |
-| スペイン語 A1 単語 | ES→JA | 456 | [JSON](https://github.com/skizo-io/dama-materials/releases/download/materials-v1/dama-spanish-a1-ja.json) |
+| 스페인어 A1 단어 | ES→KO | 456 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-spanish-a1-ko.json) |
+| スペイン語 A1 単語 | ES→JA | 456 | [JSON](https://github.com/skizo-io/sbox-public/releases/download/dama-materials-v1/dama-spanish-a1-ja.json) |
 
 A1 기초 선정 단어장입니다. 공식 DELE 전체 어휘 목록이 아닙니다. / A1基礎の選定語彙集です。DELE公式の全語彙リストではありません。
 

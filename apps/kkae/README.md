@@ -9,12 +9,12 @@ A small macOS menu-bar utility that keeps your Mac awake while you work.
 If Kkae is running, choose **Quit** from its menu before running the installer. Your saved settings are kept.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/skizo-io/kkae-releases/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/skizo-io/sbox-public/main/apps/kkae/install.sh | bash
 ```
 
 The installer checks the pinned SHA-256, Developer ID signature and Gatekeeper before installing into `~/Applications/Kkae.app`. No administrator password or developer tools are required. It never disables Gatekeeper, clears quarantine or deletes your preferences. Existing Kkae installations are backed up before replacement.
 
-Prefer a disk image? Download the DMG from [Releases](https://github.com/skizo-io/kkae-releases/releases/latest), open it, and drag Kkae into Applications. Do not install both copies.
+Prefer a disk image? Download the DMG from [Releases](https://github.com/skizo-io/sbox-public/releases/tag/kkae-macos-v0.5.17), open it, and drag Kkae into Applications. Do not install both copies.
 
 ## Sleep prevention
 
@@ -25,7 +25,7 @@ Choose `Kkae-<version>.dmg` or use the command above. GitHub's automatic **Sourc
 To verify the download without installing or launching:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/skizo-io/kkae-releases/main/install.sh | bash -s -- --check
+curl -fsSL https://raw.githubusercontent.com/skizo-io/sbox-public/main/apps/kkae/install.sh | bash -s -- --check
 ```
 
 ## Use
@@ -59,4 +59,4 @@ Disable Launch at Login before uninstalling if you enabled it.
 
 This public repository contains installation instructions and the installer script only. Application source code is kept private. No certificates, private keys or credentials are distributed. Apple notarization is a security check, not an endorsement of the app.
 
-Support: [open an issue](https://github.com/skizo-io/kkae-releases/issues).
+Support: [open an issue](https://github.com/skizo-io/sbox-public/issues).

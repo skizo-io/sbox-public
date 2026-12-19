@@ -5,7 +5,7 @@ macOS 13 이상 · Apple Silicon / Intel
 
 ## 다운로드·설치
 
-[쉬운 설치 안내](https://tinyurl.com/getkej) · [최신 설치 파일](https://github.com/skizo-io/kej-releases/releases/latest)
+[쉬운 설치 안내](https://tinyurl.com/getkej) · [최신 설치 파일](https://github.com/skizo-io/sbox-public/releases/tag/kej-macos-v0.3.32)
 
 1. ZIP 파일을 열어 압축을 푼 뒤, 폴더 안의 `Kej 설치.app`에서 **설치**를 누릅니다.
 2. 처음 한 번만 시스템 설정 → 키보드 → 입력 소스 편집 → **＋ → 한국어 → Kej**를 추가합니다.
@@ -57,7 +57,7 @@ macOS 13 이상 · Apple Silicon / Intel
 <details><summary>명령어로 설치</summary>
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/skizo-io/kej-releases/refs/heads/main/install.sh | /bin/bash
+curl -fsSL https://raw.githubusercontent.com/skizo-io/sbox-public/main/apps/kej/install.sh | /bin/bash
 ```
 
 </details>
